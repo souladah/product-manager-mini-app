@@ -90,22 +90,24 @@ npm run dev
 
 ---
 
+
 ## 📸 Screenshots
 
-**Project Overview**
-`/1.png`
+**Project Overview**  
+![Project Overview](images/1.png)
 
-**Adding a Product**
-`/2.png`
+**Adding a Product**  
+![Adding a Product](images/2.png)
 
-**Editing a Product**
-`/3.png`
+**Editing a Product**  
+![Editing a Product](images/3.png)
 
-**Filter by ID**
-`/4.png`
+**Filter by ID**  
+![Filter by ID](images/6.png)
 
-**Filter by Category**
-`/5.png`
+**Filter by Category**  
+![Filter by Category](images/5.png)
+
 
 ---
 
