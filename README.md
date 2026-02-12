@@ -103,10 +103,10 @@ npm run dev
 ![Editing a Product](3.png)
 
 **Filter by ID**  
-![Filter by ID](4.png)
+![Filter by ID](6.png)
 
 **Filter by Category**  
-![Filter by Category](5.png)
+![Filter by Category](4.png)
 
 
 
